@@ -1,0 +1,637 @@
+/* ============================================
+   KİŞİSEL VERİLERİN KORUNMASI SÖZLEŞMESİ
+   ONAY FORMU - STIL DOSYASI
+   ============================================ */
+
+/* Renk Paleti */
+:root {
+    --primary-blue: #004C97;
+    --dark-blue: #003d78;
+    --success-green: #4CAF50;
+    --white: #ffffff;
+    --light-gray: #f5f5f5;
+    --border-gray: #e0e0e0;
+    --text-dark: #333333;
+    --text-light: #666666;
+    --error-red: #d32f2f;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Reset ve Temel Stiller */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--light-gray);
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+.form-header {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+    color: var(--white);
+    padding: 40px 30px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+}
+
+.form-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: var(--success-green);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.progress-text {
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 0.95;
+}
+
+/* Form */
+.approval-form {
+    background-color: var(--white);
+    padding: 0;
+}
+
+/* Form Sections */
+.form-section {
+    padding: 30px;
+    border-bottom: 1px solid var(--border-gray);
+    background-color: var(--white);
+}
+
+.form-section:last-child {
+    border-bottom: none;
+}
+
+.form-section h2 {
+    color: var(--primary-blue);
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--primary-blue);
+}
+
+.form-section h3 {
+    color: var(--dark-blue);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.form-section p {
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* Worker Info Section */
+#workerInfoSection {
+    background-color: #f9f9f9;
+    border: 2px solid var(--primary-blue);
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#workerInfoSection h2 {
+    border-bottom-color: var(--primary-blue);
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.required {
+    color: var(--error-red);
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-gray);
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(0, 76, 151, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.error-message {
+    display: block;
+    color: var(--error-red);
+    font-size: 12px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+/* Employer Info */
+.employer-info {
+    background-color: var(--light-gray);
+    padding: 20px;
+    border-left: 4px solid var(--primary-blue);
+    border-radius: 4px;
+    margin-bottom: 25px;
+}
+
+.employer-info h3 {
+    color: var(--primary-blue);
+    margin-bottom: 10px;
+}
+
+.employer-info p {
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+/* Worker Info Display */
+.worker-info-display {
+    background-color: #f0f7ff;
+    padding: 20px;
+    border-left: 4px solid var(--success-green);
+    border-radius: 4px;
+    margin-bottom: 25px;
+}
+
+.worker-info-display h3 {
+    color: var(--success-green);
+    margin-bottom: 10px;
+}
+
+.worker-info-display p {
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+.worker-info-display span {
+    font-weight: 600;
+    color: var(--dark-blue);
+}
+
+/* Note */
+.note {
+    font-style: italic;
+    color: var(--text-light);
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* Data Lists */
+.data-list {
+    list-style-position: inside;
+    margin: 15px 0 15px 20px;
+    color: var(--text-dark);
+}
+
+.data-list li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* Article Blocks */
+.article-block {
+    background-color: var(--white);
+    border: 1px solid var(--border-gray);
+    border-radius: 6px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.article-block:hover {
+    box-shadow: var(--shadow);
+}
+
+.article-block h3 {
+    color: var(--primary-blue);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.article-block p {
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.article-block.approved {
+    background-color: #f0f7ff;
+    border-color: var(--success-green);
+}
+
+/* Signature Line */
+.signature-line {
+    background-color: var(--light-gray);
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin: 15px 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Declaration */
+.declaration {
+    background-color: #fffbf0;
+    padding: 15px;
+    border-left: 4px solid #ff9800;
+    border-radius: 4px;
+    font-style: italic;
+    color: var(--text-dark);
+    margin: 15px 0;
+}
+
+/* Buttons */
+.approve-btn,
+.download-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    focus-visible: outline 2px solid var(--primary-blue);
+    focus-visible: outline-offset 2px;
+}
+
+.approve-btn {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    width: 100%;
+    margin-top: 15px;
+}
+
+.approve-btn:hover:not(:disabled) {
+    background-color: var(--dark-blue);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.approve-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.approve-btn:disabled {
+    background-color: #cccccc;
+    color: #999999;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.approve-btn:focus-visible {
+    outline: 2px solid var(--primary-blue);
+    outline-offset: 2px;
+}
+
+/* Approval Status */
+.approval-status {
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--success-green);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.approval-status.show {
+    opacity: 1;
+}
+
+/* Receipt Section */
+.receipt-section {
+    background-color: #f0f7ff;
+    border: 2px solid var(--success-green);
+    border-radius: 8px;
+    margin-top: 40px;
+}
+
+.receipt-section h2 {
+    border-bottom-color: var(--success-green);
+}
+
+.download-btn {
+    background-color: var(--success-green);
+    color: var(--white);
+    width: 100%;
+    padding: 15px 30px;
+    font-size: 16px;
+}
+
+.download-btn:hover:not(:disabled) {
+    background-color: #45a049;
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.download-btn:disabled {
+    background-color: #cccccc;
+    color: #999999;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.download-btn:focus-visible {
+    outline: 2px solid var(--success-green);
+    outline-offset: 2px;
+}
+
+/* Button Status */
+.button-status {
+    display: block;
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--text-light);
+    text-align: center;
+}
+
+/* Receipt Template (Print Only) */
+.receipt-template {
+    display: none;
+}
+
+@media print {
+    body {
+        background-color: var(--white);
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .form-header,
+    .approval-form,
+    .approve-btn,
+    .download-btn,
+    .button-status,
+    .error-message {
+        display: none;
+    }
+
+    .receipt-template {
+        display: block;
+    }
+
+    .receipt-content {
+        padding: 40px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .receipt-content h1 {
+        text-align: center;
+        color: var(--primary-blue);
+        font-size: 24px;
+        margin-bottom: 10px;
+        border-bottom: 2px solid var(--primary-blue);
+        padding-bottom: 15px;
+    }
+
+    .receipt-content h2 {
+        text-align: center;
+        color: var(--dark-blue);
+        font-size: 18px;
+        margin: 20px 0;
+    }
+
+    .receipt-section {
+        margin: 25px 0;
+        padding: 15px;
+        border-left: 4px solid var(--primary-blue);
+        background-color: var(--light-gray);
+    }
+
+    .receipt-section h3 {
+        color: var(--primary-blue);
+        font-size: 14px;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .receipt-section p {
+        margin: 8px 0;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .receipt-footer {
+        text-align: center;
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border-gray);
+        font-size: 11px;
+        color: var(--text-light);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .form-header {
+        padding: 30px 20px;
+        margin-bottom: 30px;
+    }
+
+    .form-header h1 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .form-section h2 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .form-section h3 {
+        font-size: 16px;
+    }
+
+    .article-block {
+        padding: 20px;
+        margin-bottom: 15px;
+    }
+
+    .approve-btn,
+    .download-btn {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
+    .employer-info,
+    .worker-info-display {
+        padding: 15px;
+    }
+
+    .data-list {
+        margin-left: 15px;
+    }
+
+    .data-list li {
+        margin-bottom: 6px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+
+    .form-header {
+        padding: 20px 15px;
+        margin-bottom: 20px;
+    }
+
+    .form-header h1 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .form-section {
+        padding: 15px;
+    }
+
+    .form-section h2 {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+    .form-section h3 {
+        font-size: 14px;
+    }
+
+    .form-section p {
+        font-size: 14px;
+    }
+
+    .article-block {
+        padding: 15px;
+        margin-bottom: 12px;
+    }
+
+    .approve-btn,
+    .download-btn {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .progress-text {
+        font-size: 12px;
+    }
+}
+
+/* Accessibility */
+:focus-visible {
+    outline: 2px solid var(--primary-blue);
+    outline-offset: 2px;
+}
+
+button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+/* Keyboard Navigation */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: more) {
+    .form-section {
+        border: 2px solid var(--text-dark);
+    }
+
+    .article-block {
+        border: 2px solid var(--text-dark);
+    }
+
+    .approve-btn,
+    .download-btn {
+        border: 2px solid var(--text-dark);
+    }
+}
+
