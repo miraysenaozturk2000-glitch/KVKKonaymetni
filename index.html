@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KİŞİSEL VERİLERİN KORUNMASI SÖZLEŞMESİ ONAY FORMU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="form-header">
+            <h1>KİŞİSEL VERİLERİN KORUNMASI SÖZLEŞMESİ ONAY FORMU</h1>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="progress-text">İlerleme: <span id="progressPercent">0</span>% tamamlandı</p>
+        </header>
+
+        <form id="approvalForm" class="approval-form">
+            <!-- İşçi Bilgileri Bölümü -->
+            <section class="form-section" id="workerInfoSection">
+                <h2>İŞÇİ BİLGİLERİ</h2>
+                <div class="form-group">
+                    <label for="workerName">Adı Soyadı <span class="required">*</span></label>
+                    <input type="text" id="workerName" name="workerName" placeholder="Adınız ve soyadınız" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="tcId">T.C. Kimlik No <span class="required">*</span></label>
+                    <input type="text" id="tcId" name="tcId" placeholder="11 haneli kimlik numarası" maxlength="11" required>
+                    <span class="error-message" id="tcError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="workerAddress">Adresi <span class="required">*</span></label>
+                    <textarea id="workerAddress" name="workerAddress" placeholder="Tam adres bilgileri" required></textarea>
+                    <span class="error-message" id="addressError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="approvalDate">Tarih <span class="required">*</span></label>
+                    <input type="date" id="approvalDate" name="approvalDate" required>
+                    <span class="error-message" id="dateError"></span>
+                </div>
+            </section>
+
+            <!-- Sözleşme Başlığı -->
+            <section class="form-section">
+                <h2>KİŞİSEL VERİLERİN KORUNMASI SÖZLEŞMESİ</h2>
+            </section>
+
+            <!-- TARAFLAR Bölümü -->
+            <section class="form-section">
+                <h2>TARAFLAR</h2>
+                <div class="employer-info">
+                    <h3>İŞVEREN</h3>
+                    <p><strong>BURAY DEMİRYOLU İNŞAAT A.Ş.</strong></p>
+                    <p>Adresi: Ahlatlıbel Mah. 1902. Sok. NO: 43 ÇANKAYA / ANKARA</p>
+                </div>
+                <div class="worker-info-display">
+                    <h3>İŞÇİ</h3>
+                    <p>Adı Soyadı: <span id="displayName">-</span></p>
+                    <p>T.C. Kimlik No: <span id="displayTc">-</span></p>
+                    <p>Adresi: <span id="displayAddress">-</span></p>
+                </div>
+                <p class="note">(Bundan böyle "İŞÇİ" olarak anılacaktır.)</p>
+            </section>
+
+            <!-- SÖZLEŞMENİN KONUSU -->
+            <section class="form-section">
+                <h2>SÖZLEŞMENİN KONUSU</h2>
+                <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") gereğince kişisel verilerin otomatik veya otomatik olmayan yollarla kaydedilmesi, işlenmesi, tasniflenmesi, açıklanması, aktarılması, anonim hâle getirilmesi ve devredilmesine ilişkin usul ve esasları düzenler.</p>
+            </section>
+
+            <!-- MADDELER -->
+            <section class="form-section">
+                <h2>MADDELER</h2>
+
+                <!-- Madde 1 -->
+                <article class="article-block" id="article1" data-article="1">
+                    <h3>Madde 1</h3>
+                    <p>…/…/…… tarihinde İŞVEREN'in ……………………………………… işyerinde çalışmaya başlayan İŞÇİ; SGK, Maliye ve diğer kamu kurum/kuruluşlarınca talep edilen belgelerde yer alan bilgilerin doldurulması amacıyla kimlik kartında yer alan verilerini kendi özgür iradesi ve açık rızasıyla İŞVEREN'e vermiştir.</p>
+                    <button type="button" class="approve-btn" data-article="1" aria-label="Madde 1'i onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status1"></span>
+                </article>
+
+                <!-- Madde 2 -->
+                <article class="article-block" id="article2" data-article="2">
+                    <h3>Madde 2</h3>
+                    <p>İŞÇİ aşağıdaki kişisel verilerini kanuni amaçlar doğrultusunda kendi özgür iradesi ve açık rızasıyla İŞVEREN'e vermiştir:</p>
+                    <ul class="data-list">
+                        <li>Özgeçmiş (CV)</li>
+                        <li>T.C. kimlik numarası</li>
+                        <li>Cep telefonu numarası</li>
+                        <li>E-posta adresi</li>
+                        <li>Adres bilgileri</li>
+                        <li>Aile bilgileri</li>
+                        <li>Eğitim durumu</li>
+                        <li>Sabıka kaydı</li>
+                        <li>Banka hesap numaraları</li>
+                        <li>Sosyal güvenlik bilgileri</li>
+                        <li>Ehliyet bilgileri</li>
+                        <li>Fotoğraf</li>
+                        <li>Engellilik/rapor/icra/nafaka vb. durumlar</li>
+                        <li>COVID-19 verileri</li>
+                        <li>PCR test sonuçları</li>
+                    </ul>
+                    <button type="button" class="approve-btn" data-article="2" aria-label="Madde 2'yi onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status2"></span>
+                </article>
+
+                <!-- Madde 3 -->
+                <article class="article-block" id="article3" data-article="3">
+                    <h3>Madde 3</h3>
+                    <p>İŞÇİ, işin gerekleri kapsamında kamu kurum ve kuruluşlarınca şimdi veya ileride talep edilebilecek diğer özel bilgileri de kendi özgür iradesi ve açık rızasıyla İŞVEREN'e sağlayacaktır. Verilerin doğruluğu ve güncelliğinden İŞÇİ sorumludur.</p>
+                    <button type="button" class="approve-btn" data-article="3" aria-label="Madde 3'ü onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status3"></span>
+                </article>
+
+                <!-- Madde 4 -->
+                <article class="article-block" id="article4" data-article="4">
+                    <h3>Madde 4</h3>
+                    <p>İŞÇİ, kişisel verilerinde sonradan meydana gelecek değişiklikleri kendi özgür iradesi ve açık rızasıyla İŞVEREN'e bildirecektir. Verilerin doğruluğu ve güncelliğinden İŞÇİ sorumludur.</p>
+                    <button type="button" class="approve-btn" data-article="4" aria-label="Madde 4'ü onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status4"></span>
+                </article>
+
+                <!-- Madde 5 -->
+                <article class="article-block" id="article5" data-article="5">
+                    <h3>Madde 5</h3>
+                    <p>İŞVEREN, İŞÇİ'ye ait özel nitelikli kişisel verileri (ırk, etnik köken, siyasi düşünce, felsefi inanç, din/mezhep veya diğer inançlar, kılık-kıyafet, dernek/vakıf/sendika üyeliği, sağlık, cinsel hayat, sabıka kaydı, güvenlik tedbirleri, biyometrik ve genetik veriler vb.) üçüncü kişilerle paylaşmayacaktır. Bu veriler ancak İŞÇİ'nin açık rızası alınmak suretiyle, otomatik veya otomatik olmayan yollarla işlenebilir.</p>
+                    <button type="button" class="approve-btn" data-article="5" aria-label="Madde 5'i onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status5"></span>
+                </article>
+
+                <!-- Madde 6 -->
+                <article class="article-block" id="article6" data-article="6">
+                    <h3>Madde 6</h3>
+                    <p>İŞVEREN, işbu sözleşmede sayılan kişisel verileri yalnızca aşağıdaki kişi ve kurumlarla paylaşabilir/işleyebilir:</p>
+                    <ul class="data-list">
+                        <li>Veri Sorumlusu</li>
+                        <li>SGK yetkilileri</li>
+                        <li>Maliye yetkilileri</li>
+                        <li>T.C. Aile, Çalışma ve Sosyal Hizmetler Bakanlığı yetkilileri</li>
+                        <li>T.C. Hazine ve Maliye Bakanlığı yetkilileri</li>
+                        <li>TÜİK yetkilileri</li>
+                        <li>Kamu kurum ve kuruluşları yetkilileri</li>
+                        <li>Teknokent firması yetkilileri</li>
+                        <li>BES (Bireysel Emeklilik) firmaları</li>
+                        <li>İŞVEREN'in insan kaynakları yetkilileri</li>
+                        <li>İŞVEREN'in muhasebe işlerine bakan meslek mensupları</li>
+                    </ul>
+                    <p>Bunların dışındaki üçüncü kişilere verilmeyecek ve işlenmeyecektir.</p>
+                    <button type="button" class="approve-btn" data-article="6" aria-label="Madde 6'yı onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status6"></span>
+                </article>
+
+                <!-- Madde 7 -->
+                <article class="article-block" id="article7" data-article="7">
+                    <h3>Madde 7</h3>
+                    <p>İŞVEREN; İŞÇİ'ye ait verileri şu ortamlarda bulundurabilir, depolayabilir ve işleyebilir:</p>
+                    <ul class="data-list">
+                        <li>Kağıt ortamı</li>
+                        <li>Elektronik ortam</li>
+                        <li>Elektronik araçlar (hard disk, flash bellek, CD, DVD vb.)</li>
+                        <li>Sanal ortamlar (internet, bulut sistemleri)</li>
+                    </ul>
+                    <button type="button" class="approve-btn" data-article="7" aria-label="Madde 7'yi onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status7"></span>
+                </article>
+
+                <!-- Madde 8 -->
+                <article class="article-block" id="article8" data-article="8">
+                    <h3>Madde 8</h3>
+                    <p>İŞVEREN; İŞÇİ'ye ait verilerin güvenli ortamlarda saklanması için idari, teknik ve hukuki önlemleri alacaktır. Verilerin üçüncü kişilerce ele geçirilmesinden de sorumludur. İŞÇİ'ye ait kişisel veriler hukuka uygun ve meşru amaçlar doğrultusunda işlenecek; İŞÇİ'nin aleyhine haksızlığa yol açacak şekilde kullanılmayacaktır.</p>
+                    <button type="button" class="approve-btn" data-article="8" aria-label="Madde 8'i onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status8"></span>
+                </article>
+
+                <!-- Madde 9 -->
+                <article class="article-block" id="article9" data-article="9">
+                    <h3>Madde 9</h3>
+                    <p>İŞÇİ'ye ait tüm veriler, ilgili mevzuatta öngörülen saklama süreleri dolduktan sonra İŞVEREN tarafından kağıt, elektronik ve sanal ortamlardan geri döndürülemeyecek şekilde silinecek/yok edilecektir.</p>
+                    <button type="button" class="approve-btn" data-article="9" aria-label="Madde 9'u onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status9"></span>
+                </article>
+
+                <!-- Madde 10 -->
+                <article class="article-block" id="article10" data-article="10">
+                    <h3>Madde 10</h3>
+                    <p>İŞÇİ, işbu sözleşmede yazılı tüm maddelerin okunduğunu, anlaşıldığını ve kendisine bilgilendirme yapıldığını kabul eder. Kişisel verilerinin otomatik/otomatik olmayan yollarla kaydedilmesine, işlenmesine, tasniflenmesine, açıklanmasına, aktarılmasına, anonimleştirilmesine ve devredilmesine özgür iradesiyle ve açık rızasıyla onay verir.</p>
+                    <button type="button" class="approve-btn" data-article="10" aria-label="Madde 10'u onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status10"></span>
+                </article>
+
+                <!-- Madde 11 -->
+                <article class="article-block" id="article11" data-article="11">
+                    <h3>Madde 11</h3>
+                    <p id="article11Text">İşbu sözleşme …../…../…… tarihinde imza altına alınmış olup 11 (on bir) maddeden oluşmaktadır.</p>
+                    <p class="signature-line">İŞVEREN – Tarafından İmzalanmıştır | İŞÇİ – İmza (Okudum. Anladım. Onaylıyorum)</p>
+                    <p class="declaration">"İşbu sözleşmede geçen kişisel verilerimi, işlenmek üzere kendi özgür irademle ve açık rızamla verdiğimi kabul ederim."</p>
+                    <button type="button" class="approve-btn" data-article="11" aria-label="Madde 11'i onayla">ONAYLIYORUM</button>
+                    <span class="approval-status" id="status11"></span>
+                </article>
+
+            </section>
+
+            <!-- Makbuz İndirme Bölümü -->
+            <section class="form-section receipt-section">
+                <h2>ONAY MAKBUZU</h2>
+                <p>Tüm maddeleri onayladıktan sonra makbuzunuzu indirebilirsiniz.</p>
+                <button type="button" id="downloadReceiptBtn" class="download-btn" disabled aria-label="Makbuz indir">MAKBUZ İNDİR</button>
+                <span class="button-status" id="downloadStatus"></span>
+            </section>
+
+        </form>
+    </div>
+
+    <!-- Print-only Receipt Template (hidden) -->
+    <div id="receiptTemplate" class="receipt-template">
+        <div class="receipt-content">
+            <h1>KİŞİSEL VERİLERİN KORUNMASI SÖZLEŞMESİ ONAY FORMU</h1>
+            <h2>ONAY MAKBUZU</h2>
+            
+            <div class="receipt-section">
+                <h3>İŞÇİ BİLGİLERİ</h3>
+                <p><strong>Adı Soyadı:</strong> <span id="receiptName"></span></p>
+                <p><strong>T.C. Kimlik No:</strong> <span id="receiptTc"></span></p>
+                <p><strong>Adresi:</strong> <span id="receiptAddress"></span></p>
+            </div>
+
+            <div class="receipt-section">
+                <h3>İŞVEREN BİLGİLERİ</h3>
+                <p><strong>İşveren:</strong> BURAY DEMİRYOLU İNŞAAT A.Ş.</p>
+                <p><strong>Adres:</strong> Ahlatlıbel Mah. 1902. Sok. NO: 43 ÇANKAYA / ANKARA</p>
+            </div>
+
+            <div class="receipt-section">
+                <h3>ONAY TARİHİ VE SAATİ</h3>
+                <p><span id="receiptDateTime"></span></p>
+            </div>
+
+            <div class="receipt-section">
+                <h3>ONAYLANAN MADDELER</h3>
+                <p>Tüm 11 madde başarıyla onaylanmıştır.</p>
+            </div>
+
+            <div class="receipt-footer">
+                <p><em>Bu makbuz sözleşme metnini içermez; sadece kim tarafından hangi tarihte okunup onaylandığını gösterir.</em></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="animations.js"></script>
+</body>
+</html>
+
